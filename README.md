@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/journal.svg" width="100%" alt="Hello, I'm Sanchit. A little corner of the internet, illustrated as an inventor's workshop." />
+  <img src="journal.svg" width="100%" alt="Hello, I'm Sanchit. A little corner of the internet, illustrated as an inventor's workshop." />
 
   [My little world](https://www.sanchitthareja.dev) · [My projects](#things-from-my-workshop)
 </div>
@@ -25,7 +25,7 @@ I'm studying Electronics and Computer Engineering at Thapar. My interests wander
 Circuits, Raspberry Pis, robots, tinkering and the occasional rabbit hole. I enjoy learning by making things, whether they live on a screen or on a workbench.
 
 <div align="center">
-  <img src="assets/cat.svg" width="100%" alt="A little orange cat wandering along the workshop shelf." />
+  <img src="cat.svg" width="100%" alt="A little orange cat wandering along the workshop shelf." />
 
   <i>Still figuring things out. Still building.</i>
 
